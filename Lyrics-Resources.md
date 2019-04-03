@@ -1,0 +1,3 @@
+- [AZLyrics](https://www.azlyrics.com/i/iu.html)
+- [ColorCodedLyrics](https://colorcodedlyrics.com/2018/02/iu-aiyu-lyrics-index)
+- [Genius](https://genius.com/artists/Iu)
